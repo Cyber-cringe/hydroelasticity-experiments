@@ -1,0 +1,9 @@
+Beam roots: 1.875104068712, 4.694091132974, 7.854757438238
+Beam root residuals: 6.661e-16, 2.398e-14, 8.704e-14
+Added mass in water (kg/m): 1.963495408494
+FEM mode 1 error (N=2..16), %: 0.048344, 0.003271, 0.000208, 0.000013
+FEM mode 1..3 errors (N=16), %: 0.000013, 0.000511, 0.003975
+Scholte speed steel-water (m/s): 1479.596218135 (Rayleigh: 2963.513)
+Scholte equation residual: 2.562e-14
+Flexural-gravity min phase speed (m/s): 15.4595 at k=0.051509 m^-1
+Vacuum limit and analytical frequency-ratio checks: passed
